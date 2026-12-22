@@ -60,7 +60,7 @@ SolverStatus Solver<TLit, TWeight>::SolveInitialSat(
                              solver_options_.use_target_bumping);
     initial_solver = *initial_solver_ptr;
   }
-  if (solver_options_.use_target_bumping) {
+  if (solver_options_.solve_optimistically) {
     FixTargetsPolaritiesOptimistic(
         observables);  // Fix for the main solver anyway
   }

@@ -189,7 +189,7 @@ class Solver {
 
   // Returns the latest black-box function value found in the last black-box
   // optimization solving call
-  double GetLatestBlackBoxValue() const;
+  TWeight GetLatestBlackBoxValue() const;
 
   // Performs BlackBox optimization solving. That is, it tries to minimize the
   // value returned by the provided BlackBox function PbFunc. PbFunc should be
