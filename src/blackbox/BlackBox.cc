@@ -4,7 +4,7 @@ using namespace std;
 using namespace Aperture;
 
 template <ValidLiteral TLit, ValidWeight TWeight>
-double Solver<TLit, TWeight>::GetLatestBlackBoxValue() const {
+TWeight Solver<TLit, TWeight>::GetLatestBlackBoxValue() const {
   return latest_blackbox_value_;
 }
 
